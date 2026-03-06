@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir D:KIM)",
+      "Bash(git -C /d/KIM status)",
+      "Bash(git -C \"D:/KIM\" status)",
+      "Bash(powershell.exe -Command \"Set-Location ''D:\\\\KIM''; git status 2>&1\")",
+      "Bash(git -C \"D:/KIM\" init)",
+      "Bash(SHELL=\"/usr/bin/bash\" git -C \"D:/KIM\" status)"
+    ]
+  }
+}
